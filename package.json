@@ -1,0 +1,36 @@
+{
+  "name": "blog",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "nodemon --inspect src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "watch": "sass --watch src/resources/scss/app.scss:src/public/css/app.css"
+
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/otis275275/NodeJS-Blog.git"
+  },
+  "keywords": [
+    "Otis",
+    "NodeJS",
+    "Blog"
+  ],
+  "author": "Otis",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/otis275275/NodeJS-Blog/issues"
+  },
+  "homepage": "https://github.com/otis275275/NodeJS-Blog#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0",
+    "express-handlebars": "^8.0.3"
+  },
+  "devDependencies": {
+    "morgan": "^1.10.1",
+    "nodemon": "^3.1.10",
+    "sass": "^1.92.0"
+  }
+}
